@@ -1,0 +1,6 @@
+@InvitacionBirthdayAPI_HostAddress = http://localhost:5062
+
+GET {{InvitacionBirthdayAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
